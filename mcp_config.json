@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "frapea": {
+      "serverUrl": "https://app.frapea.com/mcp"
+    }
+  }
+}

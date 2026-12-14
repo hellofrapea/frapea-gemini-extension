@@ -1,0 +1,29 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "frapea",
+  "displayName": "Frapea",
+  "version": "1.1.0",
+  "description": "Edit videos with AI in Frapea, a free video editor in your browser: cut by transcript, remove silences, add captions, music, sound effects and voiceovers.",
+  "logo": "assets/logo.png",
+  "suggestedPrompts": [
+    "Connect to Frapea and cut the silences and filler words from my interview",
+    "Make a 30-second vertical short from my video with animated captions",
+    "Add background music and a whoosh sound on each transition"
+  ],
+  "author": {
+    "name": "Frapea",
+    "url": "https://frapea.com"
+  },
+  "homepage": "https://frapea.com/mcp",
+  "repository": "https://github.com/hellofrapea/frapea-gemini-extension",
+  "keywords": [
+    "video",
+    "video-editing",
+    "captions",
+    "subtitles",
+    "shorts",
+    "podcast",
+    "audio",
+    "editor"
+  ]
+}
