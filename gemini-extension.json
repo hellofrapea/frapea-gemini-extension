@@ -1,0 +1,11 @@
+{
+  "name": "frapea",
+  "version": "1.0.0",
+  "description": "Edit videos with Gemini in Frapea, a free video editor in your browser: cut by transcript, remove silences, add captions, music and voiceovers.",
+  "contextFileName": "GEMINI.md",
+  "mcpServers": {
+    "frapea": {
+      "httpUrl": "https://app.frapea.com/mcp"
+    }
+  }
+}
